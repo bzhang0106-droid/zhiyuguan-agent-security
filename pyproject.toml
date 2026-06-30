@@ -1,0 +1,10 @@
+[project]
+name = "xa202620-agent-security"
+version = "0.1.0"
+description = "Prototype agent security gateway for XA-202620"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.ruff]
+line-length = 120
+
